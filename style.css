@@ -170,3 +170,19 @@ nav.bottom button.on .ic { color: var(--teal); }
 .set-row b, .set-total b, .kv b { white-space: nowrap; }
 .set-row > div { padding-right: 8px; }
 .content ~ .msg, nav.bottom ~ .msg { position: fixed; left: 12px; right: 12px; bottom: calc(72px + env(safe-area-inset-bottom)); z-index: 15; max-width: 616px; margin: 0 auto; }
+
+/* ---- action menu: a dropdown at the tapped day (as on Android) ---- */
+.dd-bg { position: fixed; inset: 0; z-index: 20; background: transparent; }
+.dd { position: fixed; z-index: 21; width: min(300px, calc(100vw - 16px)); overflow-y: auto; background: #fff; border-radius: 10px;
+      box-shadow: 0 8px 28px rgba(0,0,0,.28), 0 1px 3px rgba(0,0,0,.2); padding: 4px 0; }
+.dd .sh-title { font-size: 15px; margin: 6px 14px 4px; }
+.dd .sh-info { margin: 0 8px 4px; font-size: 14px; padding: 6px 8px; }
+.dd .mh { margin: 8px 14px 0; }
+.dd .item { padding: 10px 14px; font-size: 15px; border-bottom: none; }
+.dd .item:active { background: var(--sel); }
+.dd .item span { font-size: 12px; }
+.dd input { width: calc(100% - 28px); margin: 6px 14px; }
+.dd p { margin: 6px 14px; }
+
+/* press-and-hold selection: no text selection / callout on the days */
+.grid, .days { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
