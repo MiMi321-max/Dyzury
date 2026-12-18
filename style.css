@@ -104,7 +104,7 @@ nav.bottom button.on .ic { color: var(--teal); }
 .cell .a span { flex: 1; border-radius: 3px; font-size: 9px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
 .cell .a span.more { background: #3D6B8C; color: #fff; }
 .cell .ab { flex: 2; margin: 2px 2px 2px; border-radius: 3px; font-size: 9px; font-weight: 800; color: #fff; text-align: center; overflow: hidden; }
-.cell .ab:not(:empty) { background: #C62828; }
+.cell .ab.on { background: #C62828; }
 .day.sel { background: var(--sel); box-shadow: inset 0 0 0 3px var(--teal); }
 .reqmk { color: #9A5B00; font-weight: 900; }
 
@@ -147,22 +147,11 @@ nav.bottom button.on .ic { color: var(--teal); }
 .member { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-top: 1px solid var(--line); }
 .member i { width: 18px; height: 18px; border-radius: 50%; flex: none; }
 
-/* ---- printed settlement (Download PDF → Save as PDF) ---- */
+/* ---- printing: only the document in #print (each document brings its own page styles) ---- */
 #print { display: none; }
 @media print {
-  @page { size: A4; margin: 16mm; }
-  body { background: #fff; }
   #app { display: none !important; }
-  #print { display: block; color: #000; font-size: 11pt; }
-  #print h1 { font-size: 16pt; margin: 0 0 8pt; }
-  #print h2 { font-size: 12pt; margin: 14pt 0 4pt; }
-  #print table { width: 100%; border-collapse: collapse; margin-bottom: 8pt; }
-  #print th, #print td { text-align: left; padding: 3pt 4pt; border-bottom: 0.5pt solid #999; }
-  #print table.meta th, #print table.meta td { border: none; padding: 1pt 4pt 1pt 0; }
-  #print table.meta th { width: 70pt; }
-  #print .r { text-align: right; }
-  #print tr.sum td { font-weight: 800; font-size: 13pt; border-top: 1.5pt solid #000; }
-  #print .foot { font-size: 8pt; color: #444; margin-top: 18pt; }
+  #print { display: block; }
 }
 
 /* ---- fixes after the first visual check ---- */
@@ -186,3 +175,16 @@ nav.bottom button.on .ic { color: var(--teal); }
 
 /* press-and-hold selection: no text selection / callout on the days */
 .grid, .days { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+
+/* connected duty bars: the same person on consecutive days (within a week row) */
+.cell { overflow: visible; }
+.cell .p.jl { margin-left: -6px; border-top-left-radius: 0; border-bottom-left-radius: 0; }
+.cell .p.jr { margin-right: -6px; border-top-right-radius: 0; border-bottom-right-radius: 0; }
+.cell .ab.jl { margin-left: -6px; border-top-left-radius: 0; border-bottom-left-radius: 0; }
+.cell .ab.jr { margin-right: -6px; border-top-right-radius: 0; border-bottom-right-radius: 0; }
+.cell .ab.on.rest { background: #5E7C8A; }
+.cell .p, .cell .a, .cell .ab { position: relative; z-index: 1; }
+li.day { position: relative; padding-left: 16px; }
+li.day .lbar { position: absolute; left: 0; top: 0; bottom: 0; width: 7px; }
+li.day .lbar.ju { top: -1px; }
+.rest { font-size: 13px; color: #3E5C6A; }
