@@ -1238,5 +1238,14 @@
   "Zejście: {0} off": "Zejście: {0} wolne",
   "day off after": "zejście",
   "{0} becomes a normal day again": "{0} znów zwykły dzień",
-  "↘ Day off after duty": "↘ Zejście po dyżurze"
+  "↘ Day off after duty": "↘ Zejście po dyżurze",
+  "A team joined here in Safari would stay in Safari only.": "Zespół dołączony tutaj w Safari zostałby tylko w Safari.",
+  "Android: open the link in Chrome, tap ⋮ → “Install app”. iPhone: open the link in Safari, tap Share → “Add to Home Screen”, then open Dyżury from the home screen.": "Android: otwórz link w Chrome, stuknij ⋮ → „Zainstaluj aplikację”. iPhone: otwórz link w Safari, stuknij Udostępnij → „Do ekranu początkowego”, potem otwórz Dyżury z ekranu początkowego.",
+  "Copy link": "Kopiuj link",
+  "Dyżury — the ward duty roster app. Open {0} on your phone.": "Dyżury — aplikacja do grafiku dyżurów oddziału. Otwórz {0} na telefonie.",
+  "Send the link to a colleague: they install Dyżury on their phone and can then join a team or create their own.": "Wyślij link koledze lub koleżance: instalują Dyżury na telefonie i mogą dołączyć do zespołu albo utworzyć własny.",
+  "Share invite": "Udostępnij zaproszenie",
+  "Share the app": "Udostępnij aplikację",
+  "Tap Share → “Add to Home Screen”, open Dyżury from the home screen and enter this code there:": "Stuknij Udostępnij → „Do ekranu początkowego”, otwórz Dyżury z ekranu początkowego i wpisz tam ten kod:",
+  "iPhone: install first": "iPhone: najpierw zainstaluj"
 }
