@@ -188,3 +188,19 @@ li.day { position: relative; padding-left: 16px; }
 li.day .lbar { position: absolute; left: 0; top: 0; bottom: 0; width: 7px; }
 li.day .lbar.ju { top: -1px; }
 .rest { font-size: 13px; color: #3E5C6A; }
+
+/* Zejście (day off after duty): part of the duty, not an absence. The duty bar ends slanted and runs on into the
+   next day as a striped slanted tail marked Z. */
+.cell .prow { flex: 5; display: flex; min-height: 0; position: relative; z-index: 1; }
+.cell .prow > .p { flex: 1; min-width: 0; }
+.cell .p.zr { margin-right: -6px; border-top-right-radius: 0; border-bottom-right-radius: 0; clip-path: polygon(0 0, 100% 0, calc(100% - 10px) 100%, 0 100%); }
+.cell .zt { flex: 0 0 24px; margin: 0 1px 0 -4px; position: relative;
+  background: repeating-linear-gradient(135deg, var(--c) 0 3px, rgba(255,255,255,.85) 3px 6px);
+  clip-path: polygon(0 0, 100% 0, 45% 100%, 0 100%); }
+.cell .zt.wk { margin-left: 0; }
+.cell .zt b { position: absolute; left: 3px; top: 2px; font-size: 8px; font-style: normal; line-height: 1; padding: 1px 2px; border-radius: 2px; }
+.cell .a span.zr { clip-path: polygon(0 0, 100% 0, calc(100% - 5px) 100%, 0 100%); }
+li.day .lbar.zr { clip-path: polygon(0 0, 100% 0, 100% 70%, 0 100%); }
+li.day .lbar.zt { background: repeating-linear-gradient(135deg, var(--c) 0 3px, #fff 3px 6px); clip-path: polygon(0 0, 100% 0, 0 45%); }
+.zjm { font-size: 12px; font-weight: 700; font-style: italic; color: #3E5C6A; white-space: nowrap; }
+.zjl { font-size: 13px; font-weight: 700; color: #3E5C6A; border-left: 4px solid var(--c); padding-left: 5px; margin: 2px 0; }
